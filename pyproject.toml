@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-market-tutor"
+version = "0.1.0"
+description = "Interactive Electricity Market Clearing (SMP/LMP) & Settlement (CfD) Sandbox with MCP Server, CLI, and Agent Skill"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "cyc-dacaigouzi", email = "yc1726660@gmail.com" }
+]
+keywords = ["electricity-market", "power-system", "lmp", "smp", "cfd", "mcp", "agent-skill"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/cyc-dacaigouzi/power-market-tutor"
+Repository = "https://github.com/cyc-dacaigouzi/power-market-tutor"
+Issues = "https://github.com/cyc-dacaigouzi/power-market-tutor/issues"
+
+[project.scripts]
+pmt = "power_market_tutor.cli:main"
+power-market-mcp = "power_market_tutor.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
